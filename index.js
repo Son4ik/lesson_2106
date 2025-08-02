@@ -223,3 +223,6 @@ function saveToLocalStorage() {
     //преобразуем массива товаров в json, сохраняем под ключом products
     localStorage.setItem("products", JSON.stringify(products));
 }
+
+
+//dev1 сделал это
